@@ -1,0 +1,23 @@
+/* Description:
+   Read in input.
+   Output number of ocurrences of each letter in the sentence.
+   Author: Aahana Sapra
+   Date: 10/22/25
+*/
+
+#include <iostream>
+#include <cstring>
+
+using namespace std;
+
+int main() {
+  // initialize alphabet 
+  char alphabet[26];
+  for (int i = 0; i < 26; i++) {
+    alphabet[i] = (char)('a' + i);
+  }
+
+  cout << alphabet << endl;
+  
+  return 0;
+}
